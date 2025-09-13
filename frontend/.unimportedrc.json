@@ -1,0 +1,15 @@
+{
+  "ignoreUnresolved": [],
+  "ignoreUnused": [
+    "@lexical/clipboard",
+    "@lexical/history",
+    "@lexical/markdown",
+    "@lexical/rich-text",
+    "@mdxeditor/editor",
+    "react-dnd",
+    "react-dnd-html5-backend",
+    "remark-gfm",
+    "showdown"
+  ],
+  "ignoreUnimported": []
+}

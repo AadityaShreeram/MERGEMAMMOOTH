@@ -1,0 +1,16 @@
+# Node modules
+node_modules/
+
+# Production build
+dist/
+
+# Environment variables
+.env
+
+# OS / editor files
+.DS_Store
+.vscode/
+
+# Optional: cache / coverage
+*.log
+.cache/

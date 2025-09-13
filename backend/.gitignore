@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs/
+*.log
+
+# Optional: local dev db files
+*.sqlite
+*.db
+
+# OS / editor files
+.DS_Store
+.vscode/
